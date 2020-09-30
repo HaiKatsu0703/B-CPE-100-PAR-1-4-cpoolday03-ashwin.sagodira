@@ -14,11 +14,5 @@ int my_print_alpha(void)
         putchar (letter);
         letter  ++;
     }
+    putchar(letter);
 }
-/*
-int main(void)
-{
-    my_print_alpha();
-    return(0);
-}
-/*      
