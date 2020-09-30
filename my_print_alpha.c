@@ -1,9 +1,3 @@
-/*
-** EPITECH PROJECT, 2020
-** my_print_alpha
-** File description:
-** 
-*/
 #include <stdio.h>
 int my_print_alpha(void)
 {
@@ -12,7 +6,7 @@ int my_print_alpha(void)
     while (letter <= 'z')
     {
         putchar (letter);
-        letter  ++;
+        letter ++;
     }
     putchar(letter);
 }

@@ -14,5 +14,11 @@ int my_print_digits(void)
         putchar (nb);
         nb ++;
     }
-    putchar(nb);
 }
+/*
+int main(void)
+{
+    my_print_digits();
+    return(0);
+/*        }
+    
