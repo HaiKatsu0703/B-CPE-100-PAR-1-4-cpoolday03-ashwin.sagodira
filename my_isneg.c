@@ -18,11 +18,3 @@ int my_isneg(int n)
     }
     return(0);
 }
-/*
-int main(int n)
-{
-    my_isneg(100);
-    putchar('\n');
-    return(0);
-}
-/*
