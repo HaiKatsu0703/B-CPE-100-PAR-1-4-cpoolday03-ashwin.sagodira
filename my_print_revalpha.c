@@ -16,10 +16,10 @@ int my_print_revalpha(void)
         letter  --;
     }
 }
-
+/*
 int main(void)
 {
     my_print_revalpha();
     return(0);
 }
-
+/*
