@@ -2,9 +2,11 @@
 ** EPITECH PROJECT, 2020
 ** my_print_comb
 ** File description:
-** 
+** task05
 */
+
 #include <stdio.h>
+
 int my_print_comb(void)
 {
     int a,b,c;

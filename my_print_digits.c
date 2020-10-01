@@ -2,9 +2,11 @@
 ** EPITECH PROJECT, 2020
 ** my_print_digits
 ** File description:
-** 
+** task03
 */
+
 #include <stdio.h>
+
 int my_print_digits(void)
 {
     char (nb);
