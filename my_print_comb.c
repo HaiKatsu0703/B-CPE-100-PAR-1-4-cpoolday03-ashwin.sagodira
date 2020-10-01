@@ -23,8 +23,7 @@ int my_print_comb(void)
                 putchar(y);
                char z = c + '0';
                putchar(z);
-                   if (a < '7');
-                   {
+                   if (a < 7) {
                        putchar(',');
                        putchar(' ');
                    }
@@ -33,4 +32,10 @@ int my_print_comb(void)
         }
     }
         putchar('\n');
+}
+
+int main(void)
+{
+    my_print_comb();
+    return(0);
 }
