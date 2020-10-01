@@ -11,10 +11,10 @@ int my_print_revalpha(void)
 {
     char(letter);
     letter = 'z';
-    while (letter >= 'a')
+    while (letter > 'a')
     {
         putchar (letter);
         letter  --;
     }
-    putchar(letter);
+     putchar(letter);
 }

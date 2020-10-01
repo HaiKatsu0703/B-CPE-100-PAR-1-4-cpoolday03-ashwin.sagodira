@@ -9,12 +9,12 @@
 
 int my_print_alpha(void)
 {
-    char(letter);
+    char letter ;
     letter = 'a';
-    while (letter <= 'z')
+    while (letter < 'z')
     {
         putchar (letter);
         letter ++;
     }
-    putchar(letter);
+     putchar(letter);
 }
